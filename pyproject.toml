@@ -1,0 +1,23 @@
+[project]
+name = "cricket-complaints"
+version = "0.1.0"
+description = "Finds recurring, product-solvable problems for people playing cricket"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "apscheduler>=3.10,<4",
+  "numpy",
+  "pandas",
+  "praw",
+  "pydantic>=2",
+  "requests",
+  "scikit-learn",
+  "sentence-transformers",
+  "streamlit",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
